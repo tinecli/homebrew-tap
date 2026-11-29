@@ -1,6 +1,6 @@
 cask "tinecast" do
-  version "0.1.17"
-  sha256 "7d5cead1c4bd4ded526c9f18b7e8898fb36f4737b7cc899a5e790e7303281097"
+  version "0.1.19"
+  sha256 "307f3f2fe1a0b327de9f64d0a6ce535bd6c79c82ee63f778481bb6437de9b252"
 
   url "https://github.com/tinecli/tinecast/releases/download/v#{version}/tinecast-#{version}.dmg"
   name "TineCast"
