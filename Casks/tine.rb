@@ -5,7 +5,7 @@ cask "tine" do
   url "https://github.com/tinecli/tine/releases/download/v#{version}/Tine-#{version}.dmg"
   name "Tine"
   desc "Native terminal autocomplete"
-  homepage "https://github.com/tinecli/tine"
+  homepage "https://tinecli.com"
 
   auto_updates true
   depends_on arch: :arm64
