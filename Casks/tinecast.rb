@@ -5,7 +5,7 @@ cask "tinecast" do
   url "https://github.com/tinecli/tinecast/releases/download/v#{version}/tinecast-#{version}.dmg"
   name "TineCast"
   desc "Minimal native launcher"
-  homepage "https://github.com/tinecli/tinecast"
+  homepage "https://cast.tinecli.com"
 
   auto_updates true
   depends_on arch: :arm64
